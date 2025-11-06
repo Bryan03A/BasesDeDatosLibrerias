@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_33c2268aa589d8d03b0e7157816b9e07 {
+                      width: 80%;
+                      max-width: 900px;
+                      height: 600px;
+                      border: 3px solid #444;
+                      border-radius: 10px;
+                      overflow: hidden;
+                      box-shadow: 0px 0px 12px rgba(0,0,0,0.3);
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            font-family: 'Segoe UI', sans-serif;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    <h1>Grupo 11 Legislación</h1>
+    <h2>Provincias Cotopaxi y Cañar</h2>
+    <h2>Sitios oficiales de ventas de Libros</h2>
+    
+    
+            <div class="folium-map" id="map_33c2268aa589d8d03b0e7157816b9e07" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_33c2268aa589d8d03b0e7157816b9e07 = L.map(
+                "map_33c2268aa589d8d03b0e7157816b9e07",
+                {
+                    center: [-1.5, -78.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_687cddfefbae947d3f571a83cfe35129 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_687cddfefbae947d3f571a83cfe35129.addTo(map_33c2268aa589d8d03b0e7157816b9e07);
+        
+    
+            var marker_cluster_999a61a580227095bccab66cf9f4b1e9 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_6bccbacd638e3aef0dd301b33624b92f = L.marker(
+                [-0.9311, -78.6158],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_6f69d987e9914c31f8a905913bbeacb6 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b96c8255bfe53199bcb7482bb0b6a942 = $(`<div id="html_b96c8255bfe53199bcb7482bb0b6a942" style="width: 100.0%; height: 100.0%;"><b>Hispanalibros Cía. Ltda.</b><br>Calle 2 de Mayo y General Maldonado, Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: todosnegocios / listado local</div>`)[0];
+                popup_6f69d987e9914c31f8a905913bbeacb6.setContent(html_b96c8255bfe53199bcb7482bb0b6a942);
+            
+        
+
+        marker_6bccbacd638e3aef0dd301b33624b92f.bindPopup(popup_6f69d987e9914c31f8a905913bbeacb6)
+        ;
+
+        
+    
+    
+            marker_6bccbacd638e3aef0dd301b33624b92f.bindTooltip(
+                `<div>
+                     Hispanalibros Cía. Ltda.
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_db59b1e7e28857d87392fcc984bb834e = L.marker(
+                [-0.9337, -78.6103],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_b354a4be9f2c888e7be0e3cce2f08177 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f9ab786db5e80a8d25331919b63d7336 = $(`<div id="html_f9ab786db5e80a8d25331919b63d7336" style="width: 100.0%; height: 100.0%;"><b>Rayuela Librería y Zona de Lectura</b><br>Av. Unidad Nacional 54-177 y Gabriela Mistral, Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: worldplaces / redes</div>`)[0];
+                popup_b354a4be9f2c888e7be0e3cce2f08177.setContent(html_f9ab786db5e80a8d25331919b63d7336);
+            
+        
+
+        marker_db59b1e7e28857d87392fcc984bb834e.bindPopup(popup_b354a4be9f2c888e7be0e3cce2f08177)
+        ;
+
+        
+    
+    
+            marker_db59b1e7e28857d87392fcc984bb834e.bindTooltip(
+                `<div>
+                     Rayuela Librería y Zona de Lectura
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b2f8f96272eb5a8ce70c1a4052e27a85 = L.marker(
+                [-0.9324, -78.6179],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_c61c8957f524de44208db68ee5ce6914 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_360b2a4c483184b360039ed531bd7e9e = $(`<div id="html_360b2a4c483184b360039ed531bd7e9e" style="width: 100.0%; height: 100.0%;"><b>Papelería Gallardo</b><br>Reimundo Torres y Av. 5 de Junio – San Felipe, Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: directorio local</div>`)[0];
+                popup_c61c8957f524de44208db68ee5ce6914.setContent(html_360b2a4c483184b360039ed531bd7e9e);
+            
+        
+
+        marker_b2f8f96272eb5a8ce70c1a4052e27a85.bindPopup(popup_c61c8957f524de44208db68ee5ce6914)
+        ;
+
+        
+    
+    
+            marker_b2f8f96272eb5a8ce70c1a4052e27a85.bindTooltip(
+                `<div>
+                     Papelería Gallardo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_da04c6cfb41eb5eb403584971e260578 = L.marker(
+                [-0.9346, -78.612],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_6c535e0a20f48375e44fd7396c8cf77f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_926d25f5f4e069a7101240984c54effb = $(`<div id="html_926d25f5f4e069a7101240984c54effb" style="width: 100.0%; height: 100.0%;"><b>Bibliomashca (colectivo / librería)</b><br>Calle Luis Fernando Vivero (frente a Federación Deportiva de Cotopaxi), Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: Instagram / redes sociales</div>`)[0];
+                popup_6c535e0a20f48375e44fd7396c8cf77f.setContent(html_926d25f5f4e069a7101240984c54effb);
+            
+        
+
+        marker_da04c6cfb41eb5eb403584971e260578.bindPopup(popup_6c535e0a20f48375e44fd7396c8cf77f)
+        ;
+
+        
+    
+    
+            marker_da04c6cfb41eb5eb403584971e260578.bindTooltip(
+                `<div>
+                     Bibliomashca (colectivo / librería)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5c270d123eb66421bd66c8239cec3311 = L.marker(
+                [-0.9333, -78.6167],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_be5ae8b33ef1f1c9632df63ae003e10d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7e332c32f55376ad40e3d3e3789e7937 = $(`<div id="html_7e332c32f55376ad40e3d3e3789e7937" style="width: 100.0%; height: 100.0%;"><b>Mega Popular (distribuidor / librería)</b><br>Av. 11 de Noviembre (cerca plaza de toros), Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: Megapopular (sitio oficial)</div>`)[0];
+                popup_be5ae8b33ef1f1c9632df63ae003e10d.setContent(html_7e332c32f55376ad40e3d3e3789e7937);
+            
+        
+
+        marker_5c270d123eb66421bd66c8239cec3311.bindPopup(popup_be5ae8b33ef1f1c9632df63ae003e10d)
+        ;
+
+        
+    
+    
+            marker_5c270d123eb66421bd66c8239cec3311.bindTooltip(
+                `<div>
+                     Mega Popular (distribuidor / librería)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_87ec6a0cc52c0e223c0130823347ce2e = L.marker(
+                [-0.9329, -78.616],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_3f5ec726495cf5c0a2ee14efd51e8c91 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_38e8a99b6a7d8ca6d25cdf349483c173 = $(`<div id="html_38e8a99b6a7d8ca6d25cdf349483c173" style="width: 100.0%; height: 100.0%;"><b>Librería Diocesana Latacunga</b><br>Quijano y Ordoñez 5-02 / General Maldonado (Parque San Francisco), Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: Listado distribuidor / Centro Bíblico</div>`)[0];
+                popup_3f5ec726495cf5c0a2ee14efd51e8c91.setContent(html_38e8a99b6a7d8ca6d25cdf349483c173);
+            
+        
+
+        marker_87ec6a0cc52c0e223c0130823347ce2e.bindPopup(popup_3f5ec726495cf5c0a2ee14efd51e8c91)
+        ;
+
+        
+    
+    
+            marker_87ec6a0cc52c0e223c0130823347ce2e.bindTooltip(
+                `<div>
+                     Librería Diocesana Latacunga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_eb8ebdc943adce3b56da9b2ad2dcaa8e = L.marker(
+                [-0.9312, -78.6155],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_4d48eb8ea80eeeced07f8df56f13b5d0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_aac7b17d675625126d5f64f8d188674e = $(`<div id="html_aac7b17d675625126d5f64f8d188674e" style="width: 100.0%; height: 100.0%;"><b>Infolibros Latacunga</b><br>Calle 2 de Mayo y Padre Salcedo, Latacunga<br><i>Latacunga, Cotopaxi</i><br>Fuente: Instagram / Infolibros_latacunga</div>`)[0];
+                popup_4d48eb8ea80eeeced07f8df56f13b5d0.setContent(html_aac7b17d675625126d5f64f8d188674e);
+            
+        
+
+        marker_eb8ebdc943adce3b56da9b2ad2dcaa8e.bindPopup(popup_4d48eb8ea80eeeced07f8df56f13b5d0)
+        ;
+
+        
+    
+    
+            marker_eb8ebdc943adce3b56da9b2ad2dcaa8e.bindTooltip(
+                `<div>
+                     Infolibros Latacunga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_784170f1c4356bbb1e825fce3df25442 = L.marker(
+                [-0.933, -78.6165],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_47ecfc5270f5ff321791c303f4e4058d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3492ee085cefdd2699969e4de59a95b1 = $(`<div id="html_3492ee085cefdd2699969e4de59a95b1" style="width: 100.0%; height: 100.0%;"><b>Papelería & Librería Latacunga (Facebook)</b><br>Latacunga (centro) - ver página Facebook<br><i>Latacunga, Cotopaxi</i><br>Fuente: Facebook / directorio local</div>`)[0];
+                popup_47ecfc5270f5ff321791c303f4e4058d.setContent(html_3492ee085cefdd2699969e4de59a95b1);
+            
+        
+
+        marker_784170f1c4356bbb1e825fce3df25442.bindPopup(popup_47ecfc5270f5ff321791c303f4e4058d)
+        ;
+
+        
+    
+    
+            marker_784170f1c4356bbb1e825fce3df25442.bindTooltip(
+                `<div>
+                     Papelería & Librería Latacunga (Facebook)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9b02b40f4d2cfc4b97fec279057ce215 = L.marker(
+                [-2.7438, -78.8432],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_c7d672d3608d00c28f5e2a70e58d569d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_577c238a003a68d1b8e16f816593dfc3 = $(`<div id="html_577c238a003a68d1b8e16f816593dfc3" style="width: 100.0%; height: 100.0%;"><b>Mega Unika (Papelería y librería)</b><br>Av. 24 de Mayo (Luis Cordero y Tenemaza), Azogues<br><i>Azogues, Cañar</i><br>Fuente: Facebook / todosnegocios</div>`)[0];
+                popup_c7d672d3608d00c28f5e2a70e58d569d.setContent(html_577c238a003a68d1b8e16f816593dfc3);
+            
+        
+
+        marker_9b02b40f4d2cfc4b97fec279057ce215.bindPopup(popup_c7d672d3608d00c28f5e2a70e58d569d)
+        ;
+
+        
+    
+    
+            marker_9b02b40f4d2cfc4b97fec279057ce215.bindTooltip(
+                `<div>
+                     Mega Unika (Papelería y librería)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1dc1d1352625fb02f1d72ee7dd963f69 = L.marker(
+                [-2.7449, -78.8445],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_b75f49a7b9bd70deb6e772e218e4e3c1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_17614ffd12a544011c95a1ec06978df3 = $(`<div id="html_17614ffd12a544011c95a1ec06978df3" style="width: 100.0%; height: 100.0%;"><b>Librería y Papelería Xavier's (Papelería Xaviers)</b><br>Calle Matovelle entre Serrano y Veintimilla, Azogues<br><i>Azogues, Cañar</i><br>Fuente: Cámara de Comercio / Facebook</div>`)[0];
+                popup_b75f49a7b9bd70deb6e772e218e4e3c1.setContent(html_17614ffd12a544011c95a1ec06978df3);
+            
+        
+
+        marker_1dc1d1352625fb02f1d72ee7dd963f69.bindPopup(popup_b75f49a7b9bd70deb6e772e218e4e3c1)
+        ;
+
+        
+    
+    
+            marker_1dc1d1352625fb02f1d72ee7dd963f69.bindTooltip(
+                `<div>
+                     Librería y Papelería Xavier's (Papelería Xaviers)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d2bf3f65f6f00ab4a2a0b8fd3a9e8341 = L.marker(
+                [-2.7446, -78.8442],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_7b213b5179e7aef7620edca88b6466f4 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_13c0c396b86c1b753c2b56d2d4b104a0 = $(`<div id="html_13c0c396b86c1b753c2b56d2d4b104a0" style="width: 100.0%; height: 100.0%;"><b>Papelería Divino Niño</b><br>Matovelle y Azuay (frente Banco del Austro), Azogues<br><i>Azogues, Cañar</i><br>Fuente: Cámara de Comercio Azogues (Facebook)</div>`)[0];
+                popup_7b213b5179e7aef7620edca88b6466f4.setContent(html_13c0c396b86c1b753c2b56d2d4b104a0);
+            
+        
+
+        marker_d2bf3f65f6f00ab4a2a0b8fd3a9e8341.bindPopup(popup_7b213b5179e7aef7620edca88b6466f4)
+        ;
+
+        
+    
+    
+            marker_d2bf3f65f6f00ab4a2a0b8fd3a9e8341.bindTooltip(
+                `<div>
+                     Papelería Divino Niño
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cb668671c142c9fed5c67684278c35bf = L.marker(
+                [-2.743, -78.8448],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_eeac4f2d4ba718faf6ded1ad6920753a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3744fa9d48fb570680acdd5cc3396a85 = $(`<div id="html_3744fa9d48fb570680acdd5cc3396a85" style="width: 100.0%; height: 100.0%;"><b>Papelería Amauta</b><br>Bolívar y Sucre, Azogues<br><i>Azogues, Cañar</i><br>Fuente: Directorio Yelu / listados locales</div>`)[0];
+                popup_eeac4f2d4ba718faf6ded1ad6920753a.setContent(html_3744fa9d48fb570680acdd5cc3396a85);
+            
+        
+
+        marker_cb668671c142c9fed5c67684278c35bf.bindPopup(popup_eeac4f2d4ba718faf6ded1ad6920753a)
+        ;
+
+        
+    
+    
+            marker_cb668671c142c9fed5c67684278c35bf.bindTooltip(
+                `<div>
+                     Papelería Amauta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_407678082c1e970a0dcaea78dd690476 = L.marker(
+                [-2.7442, -78.8439],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_76c3cf12db03bea24ce51ca45de13a15 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_5b4457304b31845e02de2733fa6f5cc6 = $(`<div id="html_5b4457304b31845e02de2733fa6f5cc6" style="width: 100.0%; height: 100.0%;"><b>Papelería Polinotas</b><br>Luis Cordero Serrano, Azogues<br><i>Azogues, Cañar</i><br>Fuente: Yelu / directorios</div>`)[0];
+                popup_76c3cf12db03bea24ce51ca45de13a15.setContent(html_5b4457304b31845e02de2733fa6f5cc6);
+            
+        
+
+        marker_407678082c1e970a0dcaea78dd690476.bindPopup(popup_76c3cf12db03bea24ce51ca45de13a15)
+        ;
+
+        
+    
+    
+            marker_407678082c1e970a0dcaea78dd690476.bindTooltip(
+                `<div>
+                     Papelería Polinotas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4a26777fffcd9ce151cd2de015bd21a5 = L.marker(
+                [-2.744, -78.844],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_d19bd836a9afcd479623588fbc8728e3 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f2ac0239d2fe90481bea1c7445180daf = $(`<div id="html_f2ac0239d2fe90481bea1c7445180daf" style="width: 100.0%; height: 100.0%;"><b>Distribuidora de Libros Educa Ecuador</b><br>Azogues (no especificada en directorio)<br><i>Azogues, Cañar</i><br>Fuente: EcuadorNegocios</div>`)[0];
+                popup_d19bd836a9afcd479623588fbc8728e3.setContent(html_f2ac0239d2fe90481bea1c7445180daf);
+            
+        
+
+        marker_4a26777fffcd9ce151cd2de015bd21a5.bindPopup(popup_d19bd836a9afcd479623588fbc8728e3)
+        ;
+
+        
+    
+    
+            marker_4a26777fffcd9ce151cd2de015bd21a5.bindTooltip(
+                `<div>
+                     Distribuidora de Libros Educa Ecuador
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1833d47c55697416e4465c69ce0a5151 = L.marker(
+                [-2.7447, -78.8447],
+                {
+}
+            ).addTo(marker_cluster_999a61a580227095bccab66cf9f4b1e9);
+        
+    
+        var popup_3d9ec5cb6fe6e3a0811502af16b2b13f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ed65b53a5abe336e4625eac1150239d2 = $(`<div id="html_ed65b53a5abe336e4625eac1150239d2" style="width: 100.0%; height: 100.0%;"><b>Librería Xavier (Mapcarta / referencia)</b><br>Cercanías Parque Central / Catedral, Azogues<br><i>Azogues, Cañar</i><br>Fuente: Mapcarta / listados locales</div>`)[0];
+                popup_3d9ec5cb6fe6e3a0811502af16b2b13f.setContent(html_ed65b53a5abe336e4625eac1150239d2);
+            
+        
+
+        marker_1833d47c55697416e4465c69ce0a5151.bindPopup(popup_3d9ec5cb6fe6e3a0811502af16b2b13f)
+        ;
+
+        
+    
+    
+            marker_1833d47c55697416e4465c69ce0a5151.bindTooltip(
+                `<div>
+                     Librería Xavier (Mapcarta / referencia)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_999a61a580227095bccab66cf9f4b1e9.addTo(map_33c2268aa589d8d03b0e7157816b9e07);
+        
+    
+            var layer_control_a980b79dac2cc7a98bf1a6fdaec72590_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_687cddfefbae947d3f571a83cfe35129,
+                },
+                overlays :  {
+                    "Librer\u00edas y Papeler\u00edas Cotopaxi - Ca\u00f1ar" : marker_cluster_999a61a580227095bccab66cf9f4b1e9,
+                },
+            };
+            let layer_control_a980b79dac2cc7a98bf1a6fdaec72590 = L.control.layers(
+                layer_control_a980b79dac2cc7a98bf1a6fdaec72590_layers.base_layers,
+                layer_control_a980b79dac2cc7a98bf1a6fdaec72590_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_33c2268aa589d8d03b0e7157816b9e07);
+
+        
+</script>
+</html>
